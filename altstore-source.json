@@ -1,0 +1,37 @@
+{
+  "name": "KVANT",
+  "identifier": "com.kvant.source",
+  "sourceURL": "https://kvant01.github.io/kvant-releases/altstore-source.json",
+  "website": "https://kvant01.github.io/kvant-releases/",
+  "subtitle": "KVANT Messenger — secure E2EE messenger",
+  "description": "Official KVANT Messenger source for SideStore/AltStore.",
+  "iconURL": "https://kvant01.github.io/kvant-releases/icon.png",
+  "tintColor": "#2AABEE",
+  "apps": [
+    {
+      "name": "KVANT Messenger",
+      "bundleIdentifier": "com.kvant.messenger",
+      "developerName": "KVANT",
+      "subtitle": "Secure E2EE messenger",
+      "localizedDescription": "KVANT Messenger — secure end-to-end encrypted messenger with zero-trace design.",
+      "iconURL": "https://kvant01.github.io/kvant-releases/icon.png",
+      "tintColor": "#2AABEE",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "buildVersion": "9",
+          "date": "2026-12-13T20:10:53Z",
+          "size": 17396788,
+          "downloadURL": "https://github.com/KVANT01/kvant-releases/releases/download/v1.0.9/KVANT-v1.0.9-ios.ipa",
+          "minOSVersion": "13.0",
+          "localizedDescription": "KVANT Messenger v1.0.9 (iOS/iPadOS)."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
