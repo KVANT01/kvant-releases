@@ -1,0 +1,59 @@
+{
+  "version": "1.0.8",
+  "tag": "v1.0.8",
+  "releasedAt": "2026-12-13T08:14:22.890316Z",
+  "channel": "stable",
+  "publicKeyBase64": "g8x1jSRaipG8ws+VBsyhVpJSDaoTDX1I2sa4e6b3oOw=",
+  "manifestSha256": "f41ec2b944496e02a3f3602bb3610fbf478a80a6d27143cc3a876e54b127f3ab",
+  "manifestSignatureEd25519": "BEMJfKAxWmNIemUkYRgDEk4ObyewbC1OnvIQIQcPnOkbTosuVG/zQspDNaY4JeJavHUkuBc0O0oNtcjx3SxKAA==",
+  "assets": [
+    {
+      "name": "KVANT-v1.0.8-windows-x64.zip",
+      "platform": "windows",
+      "sha256": "8067d2e25bc8dd44c79318d30a6351550210069e138c976e65663ca6175138ce",
+      "ed25519": "CW6lIFkj+E5YYIzaAiRvlVFSyRC1C8flzZEFASmt54/lZ0jdW+93K67NqM/2qjyA9rqKyWz1+HPDJ+lxod7UAw==",
+      "size": 13870343,
+      "url": "https://github.com/KVANT01/kvant-releases/releases/download/v1.0.8/KVANT-v1.0.8-windows-x64.zip"
+    },
+    {
+      "name": "KVANT-v1.0.8-android.apk",
+      "platform": "android",
+      "sha256": "c72ec74c841716172668de9d0675e9d03e14bfb09ed8fdd1f003a08a26577cf0",
+      "ed25519": "266NsxAfKkspCuoo2AXMySkqL0zRF/FmI7UAsaBLu1PmKhtjydXXIfola77pQMUZvPIpHd0QrWTNLO7TS0qVAg==",
+      "size": 79686129,
+      "url": "https://github.com/KVANT01/kvant-releases/releases/download/v1.0.8/KVANT-v1.0.8-android.apk"
+    },
+    {
+      "name": "KVANT-v1.0.8-android-arm64.apk",
+      "platform": "android-arm64",
+      "sha256": "1859771e2d078d7cb729d741c19fa65d6d35974126ab874ac5b8dbfa352b91f5",
+      "ed25519": "LOuWSr44gqH+DfJ3qlrlEi1GRv4nOOJClvIoMpJVQ+AHoKMLdiQ81Lix/e8Cma0rUHnEIf5Gsa0SEni6wl4wDg==",
+      "size": 28949891,
+      "url": "https://github.com/KVANT01/kvant-releases/releases/download/v1.0.8/KVANT-v1.0.8-android-arm64.apk"
+    },
+    {
+      "name": "KVANT-v1.0.8-ios.ipa",
+      "platform": "ios",
+      "sha256": "010215b11afd143892b9645e8960e5f029264f1aa93113c8651188768cb4af76",
+      "ed25519": "qFGwetx7k4mGvgMumuo5W2WA1G2Z1/vH6dzlCcl+bdD4cWXoIysO+sdQXCjZGjbt7EVoBjdSzCT2QezspJo5Bg==",
+      "size": 17396788,
+      "url": "https://github.com/KVANT01/kvant-releases/releases/download/v1.0.8/KVANT-v1.0.8-ios.ipa"
+    },
+    {
+      "name": "KVANT-v1.0.8-macos.dmg",
+      "platform": "macos",
+      "sha256": "d66674600759cbab44540e30f511f746d76a4675571eb9b2868bd605b2af1708",
+      "ed25519": "ZvNupnpv2eaPPRjAKu3NALT2RfUM5UBxbSlTZHqBQOhbpMTDlhykKm3Pi+MPds8SITeCsMRqRTjHS8qAkj9KBA==",
+      "size": 25838485,
+      "url": "https://github.com/KVANT01/kvant-releases/releases/download/v1.0.8/KVANT-v1.0.8-macos.dmg"
+    },
+    {
+      "name": "KVANT-v1.0.8-linux-x64.tar.gz",
+      "platform": "linux",
+      "sha256": "d7841f24899b3bfce3f28b2e6491be5e92829b1e13a57401ebed2834e64fca24",
+      "ed25519": "BLWaTzIiw21NpekvUEgNpjB86aUUeQHwmf3dcSN0cavkqIZtfaSQrTGKC4cAFlHMEXAXAfPAnpL2eRmcVzf4BQ==",
+      "size": 11675227,
+      "url": "https://github.com/KVANT01/kvant-releases/releases/download/v1.0.8/KVANT-v1.0.8-linux-x64.tar.gz"
+    }
+  ]
+}
